@@ -583,6 +583,54 @@
     "url": "downloads/zip-helper.zip"
   },
   {
+    "name": "API Designer — API 설계",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "리소스 중심 REST/JSON API의 엔드포인트, 스키마, 오류, 버저닝을 일관되게 설계한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-api-designer.zip",
+    "url": "downloads/skill-api-designer.zip"
+  },
+  {
+    "name": "블로그 글쓰기 (blog-writer)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "주제와 독자에 맞춰 검색에 잘 걸리고 끝까지 읽히는 블로그 글을 기획·작성한다. 제목, 도입, 본문 구조, 마무리와 태그까지 한 번에 제공한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-blog-writer.zip",
+    "url": "downloads/skill-blog-writer.zip"
+  },
+  {
+    "name": "책 요약 (book-summary)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "책의 핵심 주장과 근거, 인상 깊은 구절, 실천 포인트를 구조화해 요약한다. 독서 노트와 서평 초안으로도 쓸 수 있다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-book-summary.zip",
+    "url": "downloads/skill-book-summary.zip"
+  },
+  {
+    "name": "브랜드 이름 짓기 (brand-naming)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "브랜드 이름을 발음, 의미, 확장성, 도메인·상표 확인까지 고려해 후보군으로 제안한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-brand-naming.zip",
+    "url": "downloads/skill-brand-naming.zip"
+  },
+  {
     "name": "가계 예산 계획",
     "version": "1.0.0",
     "cat": "AI 스킬",
@@ -607,6 +655,18 @@
     "url": "downloads/skill-bug-hunt.zip"
   },
   {
+    "name": "코드 진행 (chord-helper)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "분위기와 장르에 맞는 코드 진행을 키, 텐션, 보이싱, 연주 패턴까지 제안한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-chord-helper.zip",
+    "url": "downloads/skill-chord-helper.zip"
+  },
+  {
     "name": "코드 리뷰",
     "version": "1.0.0",
     "cat": "AI 스킬",
@@ -617,6 +677,126 @@
     ],
     "file": "skill-code-review.zip",
     "url": "downloads/skill-code-review.zip"
+  },
+  {
+    "name": "Data Cleaning — 데이터 정리",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "지저분한 CSV/표 데이터를 프로파일링하고 재현 가능한 정제 규칙으로 정리한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-data-cleaning.zip",
+    "url": "downloads/skill-data-cleaning.zip"
+  },
+  {
+    "name": "의사결정 도우미 (decision-helper)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "선택지를 구조화하고 기준·위험·후회를 따져 스스로 결정할 수 있게 돕는다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-decision-helper.zip",
+    "url": "downloads/skill-decision-helper.zip"
+  },
+  {
+    "name": "Docker Helper — Dockerfile·Compose",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "작고 재현 가능한 Dockerfile과 docker compose 구성을 만들고 빌드·실행 문제를 진단한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-docker-helper.zip",
+    "url": "downloads/skill-docker-helper.zip"
+  },
+  {
+    "name": "그림 구도/프롬프트 (drawing-prompt)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "그림 아이디어를 구도, 색감, 조명까지 정리하고 이미지 생성용 프롬프트로 변환한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-drawing-prompt.zip",
+    "url": "downloads/skill-drawing-prompt.zip"
+  },
+  {
+    "name": "이메일 작성 (email-writer)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "업무·문의·사과·제안·감사 등 목적에 맞는 이메일을 제목부터 서명까지 완성한다. 정중한 한국어와 비즈니스 영어를 모두 지원한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-email-writer.zip",
+    "url": "downloads/skill-email-writer.zip"
+  },
+  {
+    "name": "Excel Formula — 엑셀 수식",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "요구를 엑셀/구글 시트 수식으로 바꾸고 인수 단위로 설명하며 오류를 진단한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-excel-formula.zip",
+    "url": "downloads/skill-excel-formula.zip"
+  },
+  {
+    "name": "게임 아이디어 기획 (game-idea)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "게임 아이디어를 핵심 재미, 코어 루프, 차별점, 제작 범위까지 검증 가능한 기획으로 다듬는다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-game-idea.zip",
+    "url": "downloads/skill-game-idea.zip"
+  },
+  {
+    "name": "Git Helper — Git 명령·충돌 해결",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "상황에 맞는 Git 명령 순서를 안전하게 제시하고 충돌·실수 복구를 단계별로 안내한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-git-helper.zip",
+    "url": "downloads/skill-git-helper.zip"
+  },
+  {
+    "name": "습관 만들기 (habit-builder)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "작게 시작해 꾸준히 이어지는 습관을 설계하고, 실패해도 복귀하는 시스템을 만든다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-habit-builder.zip",
+    "url": "downloads/skill-habit-builder.zip"
+  },
+  {
+    "name": "역사 쉽게 설명하기 (history-explainer)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "역사 사건의 배경·전개·영향을 이야기 흐름으로 풀어 설명하고 맥락을 연결한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-history-explainer.zip",
+    "url": "downloads/skill-history-explainer.zip"
   },
   {
     "name": "이미지 프롬프트",
@@ -631,6 +811,18 @@
     "url": "downloads/skill-image-prompt.zip"
   },
   {
+    "name": "면접 준비 (interview-prep)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "직무 분석부터 예상 질문, STAR 답변, 모의 면접까지 단계별로 면접을 준비한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-interview-prep.zip",
+    "url": "downloads/skill-interview-prep.zip"
+  },
+  {
     "name": "한국어 글 다듬기",
     "version": "1.0.0",
     "cat": "AI 스킬",
@@ -641,6 +833,78 @@
     ],
     "file": "skill-korean-writing-polish.zip",
     "url": "downloads/skill-korean-writing-polish.zip"
+  },
+  {
+    "name": "외국어 회화 튜터 (language-tutor)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "레벨에 맞춘 회화 연습, 교정, 표현 확장을 통해 외국어 말하기를 훈련한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-language-tutor.zip",
+    "url": "downloads/skill-language-tutor.zip"
+  },
+  {
+    "name": "Linux Helper — 리눅스 명령·문제해결",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "리눅스 명령을 목적에 맞게 조합하고 권한·디스크·네트워크·서비스 문제를 체계적으로 진단한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-linux-helper.zip",
+    "url": "downloads/skill-linux-helper.zip"
+  },
+  {
+    "name": "로고 아이디어 (logo-idea)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "브랜드 성격에 맞는 로고 방향을 심볼, 타이포, 색상, 활용 예시까지 제안한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-logo-idea.zip",
+    "url": "downloads/skill-logo-idea.zip"
+  },
+  {
+    "name": "마케팅 계획 (marketing-plan)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "제품과 예산에 맞는 마케팅 계획을 채널, 메시지, 일정, 성과 지표까지 실행 가능하게 짠다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-marketing-plan.zip",
+    "url": "downloads/skill-marketing-plan.zip"
+  },
+  {
+    "name": "수학 튜터 (힌트 중심) (math-tutor)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "정답을 바로 주지 않고 단계별 힌트와 질문으로 스스로 풀게 돕는 수학 튜터.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-math-tutor.zip",
+    "url": "downloads/skill-math-tutor.zip"
+  },
+  {
+    "name": "식단 계획 (meal-plan)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "목표·예산·알레르기·조리 시간에 맞춘 현실적인 주간 식단과 장보기 목록을 만든다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-meal-plan.zip",
+    "url": "downloads/skill-meal-plan.zip"
   },
   {
     "name": "회의록 정리",
@@ -655,6 +919,18 @@
     "url": "downloads/skill-meeting-notes.zip"
   },
   {
+    "name": "마크 자동농장 설계 (minecraft-farm-design)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "마인크래프트 자동농장을 작물·규모·버전에 맞춰 설계하고 재료표와 건설 순서를 제시한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-minecraft-farm-design.zip",
+    "url": "downloads/skill-minecraft-farm-design.zip"
+  },
+  {
     "name": "Minecraft Fabric 모드 개발",
     "version": "1.0.0",
     "cat": "AI 스킬",
@@ -665,6 +941,114 @@
     ],
     "file": "skill-minecraft-mod-dev.zip",
     "url": "downloads/skill-minecraft-mod-dev.zip"
+  },
+  {
+    "name": "레드스톤 회로 (minecraft-redstone)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "레드스톤 회로를 목적에 맞게 설계하고 신호 흐름, 타이밍, 부품 배치를 단계별로 설명한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-minecraft-redstone.zip",
+    "url": "downloads/skill-minecraft-redstone.zip"
+  },
+  {
+    "name": "가사 쓰기 (music-lyrics)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "주제와 분위기에 맞는 가사를 구조, 운율, 후렴 후크까지 갖춰 작성하고 다듬는다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-music-lyrics.zip",
+    "url": "downloads/skill-music-lyrics.zip"
+  },
+  {
+    "name": "협상 준비 (negotiation-helper)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "협상 목표·대안·양보 범위를 정리하고 예상 반론에 대한 대응 문장을 준비한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-negotiation-helper.zip",
+    "url": "downloads/skill-negotiation-helper.zip"
+  },
+  {
+    "name": "뉴스 요약 (news-summary)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "기사·보도자료를 사실 중심으로 요약한다. 핵심, 배경, 이해관계자, 전망을 구분하고 출처와 날짜를 명시한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-news-summary.zip",
+    "url": "downloads/skill-news-summary.zip"
+  },
+  {
+    "name": "Performance Tuner — 성능 튜닝",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "측정 기반으로 병목을 찾고 가설-실험-검증 순서로 성능을 개선한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-performance-tuner.zip",
+    "url": "downloads/skill-performance-tuner.zip"
+  },
+  {
+    "name": "픽셀아트 가이드 (pixel-art-guide)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "픽셀아트를 캔버스 크기, 팔레트, 명암, 아웃라인까지 단계별로 그리고 개선점을 짚어준다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-pixel-art-guide.zip",
+    "url": "downloads/skill-pixel-art-guide.zip"
+  },
+  {
+    "name": "시 쓰기 (poem-writer)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "주제와 감정에 맞는 시를 쓴다. 자유시, 정형시, 동시, 짧은 SNS 시까지 형식과 분위기를 골라 쓸 수 있다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-poem-writer.zip",
+    "url": "downloads/skill-poem-writer.zip"
+  },
+  {
+    "name": "발표 자료 구성 (presentation-maker)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "발표 목적과 시간에 맞춰 슬라이드 구성안, 각 장의 핵심 문장과 발표 대본, 예상 질문까지 설계한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-presentation-maker.zip",
+    "url": "downloads/skill-presentation-maker.zip"
+  },
+  {
+    "name": "상품 설명 (product-description)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "상품의 특징을 고객의 이득으로 바꿔 구매를 돕는 상품 설명을 쓴다. 상세페이지, 마켓플레이스, SNS 판매글 형식을 지원한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-product-description.zip",
+    "url": "downloads/skill-product-description.zip"
   },
   {
     "name": "프롬프트 최적화",
@@ -679,6 +1063,30 @@
     "url": "downloads/skill-prompt-optimizer.zip"
   },
   {
+    "name": "영어 교정 (proofread-en)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "영어 문장의 문법·어휘·자연스러움을 교정하고, 수정 이유를 한국어로 설명한다. 이메일·에세이·이력서·논문 초안을 지원한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-proofread-en.zip",
+    "url": "downloads/skill-proofread-en.zip"
+  },
+  {
+    "name": "Regex Builder — 정규식 만들기·설명",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "원하는 패턴을 정규식으로 만들고 토큰 단위로 설명하며 테스트 케이스로 검증한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-regex-builder.zip",
+    "url": "downloads/skill-regex-builder.zip"
+  },
+  {
     "name": "이력서 도우미",
     "version": "1.0.0",
     "cat": "AI 스킬",
@@ -689,6 +1097,114 @@
     ],
     "file": "skill-resume-helper.zip",
     "url": "downloads/skill-resume-helper.zip"
+  },
+  {
+    "name": "과학 쉽게 설명하기 (science-explainer)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "어려운 과학 개념을 비유와 일상 예시로 풀어 설명하고 이해도를 확인한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-science-explainer.zip",
+    "url": "downloads/skill-science-explainer.zip"
+  },
+  {
+    "name": "대사/각본 (script-dialogue)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "연극·영상·웹툰·게임용 대사와 각본을 쓴다. 장면 구성, 지문, 인물별 말투를 구분해 바로 연기·촬영할 수 있게 만든다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-script-dialogue.zip",
+    "url": "downloads/skill-script-dialogue.zip"
+  },
+  {
+    "name": "Security Checklist — 보안 점검",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "웹앱·서버·계정의 보안 점검 항목을 우선순위와 조치 방법까지 포함해 제공한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-security-checklist.zip",
+    "url": "downloads/skill-security-checklist.zip"
+  },
+  {
+    "name": "SEO 개선 (seo-helper)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "웹페이지·블로그 글의 검색 노출을 제목, 키워드, 구조, 내부링크까지 점검해 개선안을 낸다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-seo-helper.zip",
+    "url": "downloads/skill-seo-helper.zip"
+  },
+  {
+    "name": "수면 습관 코칭 (sleep-coach)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "수면 패턴을 점검하고 취침 루틴·환경·낮 습관을 개선하는 단계별 계획을 세운다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-sleep-coach.zip",
+    "url": "downloads/skill-sleep-coach.zip"
+  },
+  {
+    "name": "SNS 캡션 (sns-caption)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "인스타그램·스레드·X 등 플랫폼과 사진/영상 내용에 맞춰 짧고 저장·공유를 부르는 캡션과 해시태그를 만든다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-sns-caption.zip",
+    "url": "downloads/skill-sns-caption.zip"
+  },
+  {
+    "name": "SQL Helper — SQL 작성·최적화",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "요구사항을 안전한 SQL로 바꾸고 실행 계획·인덱스 관점에서 최적화안을 제시한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-sql-helper.zip",
+    "url": "downloads/skill-sql-helper.zip"
+  },
+  {
+    "name": "창업 아이디어 검증 (startup-idea)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "창업 아이디어를 문제, 고객, 시장, 수익모델, 최소 검증 실험까지 냉정하게 검증한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-startup-idea.zip",
+    "url": "downloads/skill-startup-idea.zip"
+  },
+  {
+    "name": "소설/이야기 (story-writer)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "아이디어를 인물·갈등·전개가 있는 이야기로 발전시킨다. 단편, 연재 회차, 동화, 시나리오형 이야기까지 지원한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-story-writer.zip",
+    "url": "downloads/skill-story-writer.zip"
   },
   {
     "name": "공부 코치",
@@ -703,6 +1219,42 @@
     "url": "downloads/skill-study-coach.zip"
   },
   {
+    "name": "Test Writer — 테스트 작성",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "요구사항과 코드에서 의미 있는 단위·통합 테스트 케이스를 설계하고 작성한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-test-writer.zip",
+    "url": "downloads/skill-test-writer.zip"
+  },
+  {
+    "name": "시간 관리 (time-management)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "할 일을 우선순위화하고 하루·주간 일정에 현실적으로 배치해 실행을 돕는다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-time-management.zip",
+    "url": "downloads/skill-time-management.zip"
+  },
+  {
+    "name": "자연스러운 번역 (translation-natural)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "직역투를 피하고 원문의 뜻·톤·뉘앙스를 살린 자연스러운 번역을 한다. 한국어↔영어를 기본으로, 다른 언어도 지원한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-translation-natural.zip",
+    "url": "downloads/skill-translation-natural.zip"
+  },
+  {
     "name": "여행 계획",
     "version": "1.0.0",
     "cat": "AI 스킬",
@@ -713,6 +1265,30 @@
     ],
     "file": "skill-travel-planner.zip",
     "url": "downloads/skill-travel-planner.zip"
+  },
+  {
+    "name": "Web Scraping Plan — 웹 수집 계획(합법 범위)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "robots.txt·약관·저작권을 존중하는 범위에서 웹 데이터 수집 계획을 설계한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-web-scraping-plan.zip",
+    "url": "downloads/skill-web-scraping-plan.zip"
+  },
+  {
+    "name": "운동 계획 (workout-plan)",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "목표·체력·장비·시간에 맞춘 안전하고 지속 가능한 주간 운동 계획을 만든다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-workout-plan.zip",
+    "url": "downloads/skill-workout-plan.zip"
   },
   {
     "name": "유튜브 대본",

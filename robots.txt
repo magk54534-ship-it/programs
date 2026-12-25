@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magk54534-ship-it.github.io/programs/sitemap.xml
