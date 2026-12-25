@@ -23,14 +23,14 @@
   },
   {
     "name": "Auto Shop",
-    "version": "1.0.0+26.3",
+    "version": "1.2.0+26.3",
     "cat": "Minecraft 모드",
-    "desc": "채팅으로 /아이템 diamond 64 입력하면 상점에서 자동 구매. 패킷 방식, 마우스 안 움직임.",
+    "desc": "채팅으로 /아이템 diamond 64 입력하면 상점 창 안 뜨고 패킷만으로 자동 구매.",
     "tags": [
       "Fabric 26.3"
     ],
-    "file": "autoshop-1.0.0+26.3.jar",
-    "url": "downloads/autoshop-1.0.0+26.3.jar"
+    "file": "autoshop-1.2.0+26.3.jar",
+    "url": "downloads/autoshop-1.2.0+26.3.jar"
   },
   {
     "name": "자막 싱크 조정 (srt-shift)",
