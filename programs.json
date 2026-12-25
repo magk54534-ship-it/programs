@@ -1,0 +1,729 @@
+[
+  {
+    "name": "Q-Guns",
+    "version": "2.3.0+26.3",
+    "cat": "Minecraft 모드",
+    "desc": "권총 15종, RPG 5종, 저격총 2종, 수류탄과 연막탄. 손 그립, 스킨 색 자동 반영, 사격·재장전 모션.",
+    "tags": [
+      "Fabric 26.3"
+    ],
+    "file": "qguns-2.3.0+26.3.jar",
+    "url": "downloads/qguns-2.3.0+26.3.jar"
+  },
+  {
+    "name": "Chat Translate",
+    "version": "1.3.0+26.3",
+    "cat": "Minecraft 모드",
+    "desc": "받은 채팅 자동 번역, 보내는 채팅 번역해서 전송. Mod Menu 설정, Gemma-3-1B 로컬 모델.",
+    "tags": [
+      "Fabric 26.3"
+    ],
+    "file": "chattranslate-1.3.0+26.3.jar",
+    "url": "downloads/chattranslate-1.3.0+26.3.jar"
+  },
+  {
+    "name": "Auto Shop",
+    "version": "1.0.0+26.3",
+    "cat": "Minecraft 모드",
+    "desc": "채팅으로 /아이템 diamond 64 입력하면 상점에서 자동 구매. 패킷 방식, 마우스 안 움직임.",
+    "tags": [
+      "Fabric 26.3"
+    ],
+    "file": "autoshop-1.0.0+26.3.jar",
+    "url": "downloads/autoshop-1.0.0+26.3.jar"
+  },
+  {
+    "name": "ascii-image — 이미지 아스키 아트 변환",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "이미지를 흑백으로 바꿔 밝기에 따라 문자로 매핑합니다. 터미널 문자 비율(세로 약 2배)을 자동 보정합니다. Pillow가 필요합니다 (`pip install Pillow`).",
+    "tags": [
+      "Python"
+    ],
+    "file": "ascii-image.zip",
+    "url": "downloads/ascii-image.zip"
+  },
+  {
+    "name": "폴더 백업 동기화",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "원본에서 새 파일과 변경된 파일만 대상 폴더로 복사합니다. 대상의 파일은 삭제하지 않으며 --dry-run으로 미리 볼 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "backup-sync.zip",
+    "url": "downloads/backup-sync.zip"
+  },
+  {
+    "name": "15. Base64 도구 (base64-tool)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "텍스트 또는 파일을 Base64로 인코딩하고, 반대로 디코딩합니다. 바이너리 파일도 처리할 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "base64-tool.zip",
+    "url": "downloads/base64-tool.zip"
+  },
+  {
+    "name": "대량 이름변경",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "접두사/접미사/번호/문자열·정규식 치환으로 파일 이름을 한꺼번에 바꿉니다. 기본은 미리보기이며 --apply를 줘야 실행됩니다. 충돌 시 건너뜁니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "batch-rename.zip",
+    "url": "downloads/batch-rename.zip"
+  },
+  {
+    "name": "BMI 계산기 (bmi-calculator)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "BMI(대한비만학회 기준), 정상 체중 범위, 기초대사량(Mifflin-St Jeor), 활동량별 하루 소비 칼로리와 권장 섭취량을 계산합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "bmi-calculator.zip",
+    "url": "downloads/bmi-calculator.zip"
+  },
+  {
+    "name": "calculator-plus — 안전한 계산기",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "`eval`을 쓰지 않고 `ast` 모듈로 파싱해 허용된 연산·함수·변수만 평가합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "calculator-plus.zip",
+    "url": "downloads/calculator-plus.zip"
+  },
+  {
+    "name": "18. 색상 변환기 (color-converter)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "HEX / RGB / HSL / HSV 표기를 자동 감지해 네 가지 형식으로 모두 변환해 보여줍니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "color-converter.zip",
+    "url": "downloads/color-converter.zip"
+  },
+  {
+    "name": "17. CSV 요약 통계 (csv-stats)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "CSV의 행/열 수, 열별 결측·고유값 개수, 숫자 열의 합·평균·중앙값·최소·최대·표준편차를 보여줍니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "csv-stats.zip",
+    "url": "downloads/csv-stats.zip"
+  },
+  {
+    "name": "D-day 계산기 (dday-calculator)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "D-day, 두 날짜의 차이, 요일, 며칠 뒤/전 날짜를 계산합니다. 표준 라이브러리만 사용합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "dday-calculator.zip",
+    "url": "downloads/dday-calculator.zip"
+  },
+  {
+    "name": "dice-roller — 주사위 굴리기",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "NdM 표기(예: `2d6`, `1d20+3`)로 주사위를 굴려 개별 결과와 합계를 출력합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "dice-roller.zip",
+    "url": "downloads/dice-roller.zip"
+  },
+  {
+    "name": "파일 중복 찾기",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "같은 크기의 파일을 먼저 묶고 해시(SHA-256 등)로 비교해 중복 그룹과 절약 가능한 용량을 리포트합니다. 파일은 삭제하지 않습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "duplicate-finder.zip",
+    "url": "downloads/duplicate-finder.zip"
+  },
+  {
+    "name": "빈 폴더 찾기/삭제",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "중첩된 빈 폴더까지 찾아 목록을 보여줍니다. --apply 없이는 삭제하지 않으며 루트 폴더는 지우지 않습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "empty-folder-cleaner.zip",
+    "url": "downloads/empty-folder-cleaner.zip"
+  },
+  {
+    "name": "가계부 (expense-tracker)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "수입/지출을 기록하고 월별·카테고리별 요약과 CSV 내보내기를 제공합니다. 기본 저장 위치는 `~/.local/share/expense-tracker/expenses.json`이며 `--data`로 바꿀 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "expense-tracker.zip",
+    "url": "downloads/expense-tracker.zip"
+  },
+  {
+    "name": "확장자별 폴더 정리",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "파일을 확장자별(또는 이미지/문서 등 분류별) 폴더로 이동합니다. 기본 미리보기, 이름 충돌 시 '(1)'을 붙입니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "extension-organizer.zip",
+    "url": "downloads/extension-organizer.zip"
+  },
+  {
+    "name": "파일 분할/합치기",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "큰 파일을 조각(.part001...)으로 나누고 매니페스트(JSON)에 SHA-256을 기록합니다. 합칠 때 무결성을 검증합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "file-splitter.zip",
+    "url": "downloads/file-splitter.zip"
+  },
+  {
+    "name": "폴더 변경 감시",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "폴링 방식으로 폴더를 감시해 파일 추가/삭제/수정을 시간과 함께 로그로 남깁니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "file-watcher-lite.zip",
+    "url": "downloads/file-watcher-lite.zip"
+  },
+  {
+    "name": "폴더 용량 분석",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "하위 폴더별·확장자별 용량 비율과 가장 큰 파일 상위 N개를 막대 그래프와 함께 보여줍니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "folder-size.zip",
+    "url": "downloads/folder-size.zip"
+  },
+  {
+    "name": "grade-calculator — 학점 계산",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "과목별 등급(A+ 4.5 ~ F 0.0)과 학점으로 가중 평균 평점(GPA)을 계산하고,",
+    "tags": [
+      "Python"
+    ],
+    "file": "grade-calculator.zip",
+    "url": "downloads/grade-calculator.zip"
+  },
+  {
+    "name": "습관 트래커 (habit-tracker)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "습관을 추가하고 매일 체크인하면 현재/최장 연속일수와 최근 7일 달성률을 보여줍니다. 기본 저장 위치는 `~/.local/share/habit-tracker/habits.json`이며 `--data`로 바꿀 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "habit-tracker.zip",
+    "url": "downloads/habit-tracker.zip"
+  },
+  {
+    "name": "14. 해시 도구 (hash-tool)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "파일 또는 텍스트의 md5/sha1/sha256/sha512 해시를 계산하고, 기대값과 비교하는 검증 모드를 지원합니다. 큰 파일도 청크 단위로 읽습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "hash-tool.zip",
+    "url": "downloads/hash-tool.zip"
+  },
+  {
+    "name": "http-status-checker — URL 상태 확인",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "`urllib`로 URL의 HTTP 상태 코드, 응답 시간, 콘텐츠 타입/크기를 확인합니다. 여러 URL을 한 번에 검사할 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "http-status-checker.zip",
+    "url": "downloads/http-status-checker.zip"
+  },
+  {
+    "name": "image-converter — 이미지 포맷 변환",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "이미지를 png/jpg/webp/bmp/gif로 변환합니다. 폴더 일괄 변환을 지원하고, 투명 배경을 jpg로 바꿀 때는 배경색을 채웁니다. Pillow가 필요합니다 (`pip install Pillow`).",
+    "tags": [
+      "Python"
+    ],
+    "file": "image-converter.zip",
+    "url": "downloads/image-converter.zip"
+  },
+  {
+    "name": "image-info — 이미지 정보 조회",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "이미지의 포맷, 색상 모드, 픽셀 크기, 프레임 수, 파일 용량, DPI를 보여줍니다. 폴더를 주면 안의 이미지를 일괄 조회합니다. Pillow가 필요합니다 (`pip install Pillow`).",
+    "tags": [
+      "Python"
+    ],
+    "file": "image-info.zip",
+    "url": "downloads/image-info.zip"
+  },
+  {
+    "name": "image-resizer — 이미지 리사이즈",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "비율을 유지하며 이미지 크기를 조절합니다. 폴더를 주면 안의 이미지를 일괄 처리합니다. Pillow가 필요합니다 (`pip install Pillow`).",
+    "tags": [
+      "Python"
+    ],
+    "file": "image-resizer.zip",
+    "url": "downloads/image-resizer.zip"
+  },
+  {
+    "name": "ip-calculator — IP/서브넷 계산기",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "표준 라이브러리 `ipaddress`로 네트워크 주소, 브로드캐스트, 넷마스크, 사용 가능 호스트 수와 범위를 계산합니다. IPv4/IPv6 모두 지원합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "ip-calculator.zip",
+    "url": "downloads/ip-calculator.zip"
+  },
+  {
+    "name": "16. JSON 포맷터 (json-formatter)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "파일 또는 표준 입력의 JSON을 들여쓰기로 정렬하거나 한 줄로 압축하고, 키 정렬과 유효성 검증을 지원합니다. 한글은 기본적으로 그대로 출력됩니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "json-formatter.zip",
+    "url": "downloads/json-formatter.zip"
+  },
+  {
+    "name": "loan-calculator — 대출 이자 계산",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "원리금균등/원금균등 상환 방식의 월별 상환표와 총이자를 계산합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "loan-calculator.zip",
+    "url": "downloads/loan-calculator.zip"
+  },
+  {
+    "name": "log-analyzer — 로그 분석",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "로그 파일에서 레벨(TRACE/DEBUG/INFO/WARN/ERROR/CRITICAL)별 개수, 시간대별 분포, 키워드 등장 줄 수, 자주 반복되는 에러 메시지를 집계합니다. `HH:MM` 또는 `HH:MM:SS` 시각 표기를 인식합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "log-analyzer.zip",
+    "url": "downloads/log-analyzer.zip"
+  },
+  {
+    "name": "lotto-picker — 로또 번호 생성기",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "1~45 중 중복 없이 6개를 뽑는 로또 번호 세트를 무작위로 생성합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "lotto-picker.zip",
+    "url": "downloads/lotto-picker.zip"
+  },
+  {
+    "name": "마크다운 목차 생성기 (markdown-toc)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "마크다운 헤딩(`#`~`######`)을 추출해 GitHub 방식 앵커 링크 목차를 만듭니다. 코드 블록 안의 `#`는 무시하고, 중복 제목에는 `-1`, `-2`를 붙입니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "markdown-toc.zip",
+    "url": "downloads/markdown-toc.zip"
+  },
+  {
+    "name": "메모 관리 (memo-pad)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "제목·본문·태그가 있는 메모를 JSON으로 저장하고 검색합니다. 기본 저장 위치는 `~/.local/share/memo-pad/memos.json`이며 `--data`로 바꿀 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "memo-pad.zip",
+    "url": "downloads/memo-pad.zip"
+  },
+  {
+    "name": "morse-code — 모스부호 변환",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "영문·숫자·일부 문장부호와 모스부호를 서로 변환합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "morse-code.zip",
+    "url": "downloads/morse-code.zip"
+  },
+  {
+    "name": "13. 안전한 비밀번호 생성기 (password-generator)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "암호학적으로 안전한 `secrets` 모듈로 비밀번호를 생성합니다. 선택한 문자 종류가 최소 1개씩 포함되며, 엔트로피 기반 강도를 표시합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "password-generator.zip",
+    "url": "downloads/password-generator.zip"
+  },
+  {
+    "name": "뽀모도로 타이머 (pomodoro-timer)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "작업/휴식 사이클을 진행률 막대와 카운트다운으로 보여줍니다. Ctrl+C로 중단할 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "pomodoro-timer.zip",
+    "url": "downloads/pomodoro-timer.zip"
+  },
+  {
+    "name": "port-checker — TCP 포트 열림 확인",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "소켓 연결을 시도해 TCP 포트가 열려 있는지 확인합니다. 잘 알려진 포트는 서비스명을 함께 표시합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "port-checker.zip",
+    "url": "downloads/port-checker.zip"
+  },
+  {
+    "name": "qr-text-art — 텍스트 터미널 아트 배너",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "내장 5x7 비트맵 폰트로 텍스트를 큰 터미널 아트 배너로 출력합니다. 지원 문자는 A-Z, 0-9, 공백, `- . ! ? : / _`이며 소문자는 대문자로 변환됩니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "qr-text-art.zip",
+    "url": "downloads/qr-text-art.zip"
+  },
+  {
+    "name": "random-picker — 랜덤 추첨",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "항목 목록에서 가중치를 적용해 무작위로 뽑습니다. 항목은 명령행이나 파일(한 줄에 하나)로 줄 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "random-picker.zip",
+    "url": "downloads/random-picker.zip"
+  },
+  {
+    "name": "최근 수정 파일 찾기",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "최근 N일 안에 수정된 파일을 최신순으로, 상대 시간(예: 3시간 전)과 함께 보여줍니다. 확장자 필터를 지원합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "recent-files.zip",
+    "url": "downloads/recent-files.zip"
+  },
+  {
+    "name": "플래시카드 (study-flashcard)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "카드를 덱별로 추가하고 퀴즈를 풀면 카드별/누적 정답률이 기록됩니다. 기본 저장 위치는 `~/.local/share/study-flashcard/cards.json`이며 `--data`로 바꿀 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "study-flashcard.zip",
+    "url": "downloads/study-flashcard.zip"
+  },
+  {
+    "name": "system-info — 시스템 정보 조회",
+    "version": "1.0.0",
+    "cat": "이미지·시스템",
+    "desc": "표준 라이브러리만으로 OS, CPU 코어 수, 부하 평균, 메모리(Linux `/proc/meminfo`), 디스크 사용량, 가동 시간을 출력합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "system-info.zip",
+    "url": "downloads/system-info.zip"
+  },
+  {
+    "name": "글자수 세기 (text-counter)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "글자수(공백 포함/제외), 단어수, 문장수, 문단수, 줄수, 예상 읽는 시간을 계산합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "text-counter.zip",
+    "url": "downloads/text-counter.zip"
+  },
+  {
+    "name": "11. 텍스트 줄 정렬기 (text-sorter)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "파일 또는 표준 입력의 줄들을 사전순·길이순으로 정렬하고, 중복 제거와 역순 정렬을 지원합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "text-sorter.zip",
+    "url": "downloads/text-sorter.zip"
+  },
+  {
+    "name": "tip-splitter — 더치페이 계산",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "팁을 포함한 총액을 인원수대로 나누고, 1인당 금액을 지정 단위로 올림해 부족하지 않게 계산합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "tip-splitter.zip",
+    "url": "downloads/tip-splitter.zip"
+  },
+  {
+    "name": "할일 관리 (todo-manager)",
+    "version": "1.0.0",
+    "cat": "일상·공부",
+    "desc": "우선순위(높음/보통/낮음)와 마감일을 지원하는 할일 목록입니다. 데이터는 기본적으로 `~/.local/share/todo-manager/todos.json`에 저장되며, `--data`로 경로를 바꿀 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "todo-manager.zip",
+    "url": "downloads/todo-manager.zip"
+  },
+  {
+    "name": "typing-test — 타자 연습",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "내장 문장(한국어·영어)을 제시하고, 입력 시간과 정확도를 측정해 분당 글자 수와 WPM을 계산합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "typing-test.zip",
+    "url": "downloads/typing-test.zip"
+  },
+  {
+    "name": "19. 단위 변환기 (unit-converter)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "길이·무게·온도·데이터·속도 단위를 변환합니다. 한국어 단위 이름도 사용할 수 있습니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "unit-converter.zip",
+    "url": "downloads/unit-converter.zip"
+  },
+  {
+    "name": "20. URL 도구 (url-tool)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "URL 퍼센트 인코딩/디코딩과, 스킴·호스트·경로·쿼리 파라미터 분해를 지원합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "url-tool.zip",
+    "url": "downloads/url-tool.zip"
+  },
+  {
+    "name": "uuid-generator — UUID 생성",
+    "version": "1.0.0",
+    "cat": "계산·재미",
+    "desc": "UUID v4(무작위)/v1(시간·MAC 기반)을 생성하거나 기존 UUID를 검증합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "uuid-generator.zip",
+    "url": "downloads/uuid-generator.zip"
+  },
+  {
+    "name": "12. 단어 빈도 분석기 (word-frequency)",
+    "version": "1.0.0",
+    "cat": "텍스트·개발",
+    "desc": "파일 또는 직접 입력한 텍스트에서 한글·영문 단어의 등장 횟수를 세어 상위 N개를 비율과 막대 그래프로 보여줍니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "word-frequency.zip",
+    "url": "downloads/word-frequency.zip"
+  },
+  {
+    "name": "ZIP 압축/해제/목록",
+    "version": "1.0.0",
+    "cat": "파일 도구",
+    "desc": "ZIP 압축·해제·내용 목록을 제공합니다. 해제 시 ../ 같은 경로 탈출(zip-slip)을 차단합니다.",
+    "tags": [
+      "Python"
+    ],
+    "file": "zip-helper.zip",
+    "url": "downloads/zip-helper.zip"
+  },
+  {
+    "name": "가계 예산 계획",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "수입/지출을 나눠 저축 가능한 예산을 만든다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-budget-planner.zip",
+    "url": "downloads/skill-budget-planner.zip"
+  },
+  {
+    "name": "버그 찾기",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "재현부터 원인 확정까지 체계적으로 디버깅한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-bug-hunt.zip",
+    "url": "downloads/skill-bug-hunt.zip"
+  },
+  {
+    "name": "코드 리뷰",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "버그, 보안, 성능, 가독성 순으로 코드를 검토한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-code-review.zip",
+    "url": "downloads/skill-code-review.zip"
+  },
+  {
+    "name": "이미지 프롬프트",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "원하는 이미지를 생성 AI 프롬프트로 구체화한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-image-prompt.zip",
+    "url": "downloads/skill-image-prompt.zip"
+  },
+  {
+    "name": "한국어 글 다듬기",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "맞춤법, 문장 흐름, 톤을 유지하며 글을 자연스럽게 다듬는다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-korean-writing-polish.zip",
+    "url": "downloads/skill-korean-writing-polish.zip"
+  },
+  {
+    "name": "회의록 정리",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "회의 메모를 결정/할일/담당/기한으로 정리한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-meeting-notes.zip",
+    "url": "downloads/skill-meeting-notes.zip"
+  },
+  {
+    "name": "Minecraft Fabric 모드 개발",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "Fabric 모드 구조, mixin, 아이템/블록 등록, 빌드와 충돌 디버깅을 돕는다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-minecraft-mod-dev.zip",
+    "url": "downloads/skill-minecraft-mod-dev.zip"
+  },
+  {
+    "name": "프롬프트 최적화",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "AI 프롬프트를 목표/맥락/제약/형식으로 재구성한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-prompt-optimizer.zip",
+    "url": "downloads/skill-prompt-optimizer.zip"
+  },
+  {
+    "name": "이력서 도우미",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "경험을 성과 중심으로 이력서 문장으로 바꾼다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-resume-helper.zip",
+    "url": "downloads/skill-resume-helper.zip"
+  },
+  {
+    "name": "공부 코치",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "개념을 단계별로 가르치고 퀴즈로 확인한다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-study-coach.zip",
+    "url": "downloads/skill-study-coach.zip"
+  },
+  {
+    "name": "여행 계획",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "일정, 동선, 예산을 현실적으로 짜준다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-travel-planner.zip",
+    "url": "downloads/skill-travel-planner.zip"
+  },
+  {
+    "name": "유튜브 대본",
+    "version": "1.0.0",
+    "cat": "AI 스킬",
+    "desc": "훅, 본론, 마무리 구조로 대본을 쓴다.",
+    "tags": [
+      "AI 스킬",
+      "SKILL.md"
+    ],
+    "file": "skill-youtube-script.zip",
+    "url": "downloads/skill-youtube-script.zip"
+  }
+]
