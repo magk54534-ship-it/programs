@@ -1,6 +1,6 @@
 # ? Programs
 
-Minecraft 모드 3개, Python 프로그램 50개, AI 스킬 60개 모음.
+Minecraft 모드 3개, Python 프로그램 60개, AI 스킬 60개 모음.
 
 **다운로드는 사이트에서만 해요:** https://magk54534-ship-it.github.io/programs/
 
@@ -9,7 +9,7 @@ Minecraft 모드 3개, Python 프로그램 50개, AI 스킬 60개 모음.
 ## 구성
 - `index.html`, `programs.json`, `assets/` — 다운로드 사이트
 - `downloads/` — 사이트 다운로드 파일
-- `programs/` — Python 프로그램 50개 소스
+- `programs/` — Python 프로그램 60개 소스
 - `skills/` — AI 스킬 60개 소스
 
 ## 광고
