@@ -12,7 +12,7 @@ nav{display:flex;gap:22px;white-space:nowrap}
 nav a{text-decoration:none;font-size:14px;font-weight:700}
 main{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4vw,56px) 80px}
 .opening{padding:clamp(36px,6vw,72px) 0 28px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-size:clamp(52px,10vw,132px);line-height:.92;letter-spacing:-.05em;font-weight:900}
+h1{margin:0;font-size:clamp(38px,11vw,132px);line-height:1.04;letter-spacing:-.03em;font-weight:900;word-break:keep-all}
 h1 span{color:var(--accent)}
 .lede{max-width:62ch;margin:20px 0 28px;color:var(--muted);font-size:20px}
 .search-wrap{position:relative;max-width:760px}
@@ -47,5 +47,5 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 .prose{max-width:72ch;padding:56px 0}
 .prose p{color:var(--muted);font-size:20px}
 .empty{color:var(--muted);padding:32px 0}
-@media(max-width:640px){nav{display:none}.row{grid-template-columns:1fr}.dl{justify-self:start}.steps li{grid-template-columns:1fr;gap:6px}.lede{font-size:16px}}
+@media(max-width:640px){h1{font-size:clamp(36px,11.5vw,56px)}.opening{padding-top:32px}nav{display:none}.row{grid-template-columns:1fr}.dl{justify-self:start}.steps li{grid-template-columns:1fr;gap:6px}.lede{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
