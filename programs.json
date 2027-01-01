@@ -45,6 +45,42 @@
   "url": "downloads/docbatch-1.0.0.zip"
  },
  {
+  "name": "사진 일괄 변환·압축 (ImgBatch)",
+  "version": "1.0.0",
+  "cat": "파일 도구",
+  "desc": "폴더 안 사진을 jpg/png/webp로 한 번에 변환하고 크기·용량을 줄여요. EXIF 위치정보도 지워요. 원본은 그대로 둬요.",
+  "tags": [
+   "Python",
+   "신규"
+  ],
+  "file": "imgbatch-1.0.0.zip",
+  "url": "downloads/imgbatch-1.0.0.zip"
+ },
+ {
+  "name": "PDF 합치기·나누기 (PdfBatch)",
+  "version": "1.0.0",
+  "cat": "파일 도구",
+  "desc": "PDF 여러 개 합치기, 페이지별로 나누기, 회전, 텍스트 추출까지. 원본 파일은 건드리지 않아요.",
+  "tags": [
+   "Python",
+   "신규"
+  ],
+  "file": "pdfbatch-1.0.0.zip",
+  "url": "downloads/pdfbatch-1.0.0.zip"
+ },
+ {
+  "name": "엑셀 합치기·시트 나누기 (SheetBatch)",
+  "version": "1.0.0",
+  "cat": "파일 도구",
+  "desc": "엑셀 파일 여러 개를 하나로 합치고(같은 양식은 한 시트로), 시트별 분리, CSV 변환까지 해요.",
+  "tags": [
+   "Python",
+   "신규"
+  ],
+  "file": "sheetbatch-1.0.0.zip",
+  "url": "downloads/sheetbatch-1.0.0.zip"
+ },
+ {
   "name": "자막 싱크 조정 (srt-shift)",
   "version": "1.0.0",
   "cat": "파일 도구",
